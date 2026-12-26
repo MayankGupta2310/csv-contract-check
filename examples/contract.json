@@ -1,0 +1,9 @@
+{
+  "columns": [
+    {"name": "id", "type": "integer", "min": 1},
+    {"name": "status", "type": "string", "enum": ["new", "done"]},
+    {"name": "price", "type": "number", "min": 0},
+    {"name": "due", "type": "date", "nullable": true},
+    {"name": "active", "type": "boolean"}
+  ]
+}
